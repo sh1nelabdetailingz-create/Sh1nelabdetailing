@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SH1NELAB Detailing</title>
+  <style>
+    :root {
+      --accent:#f59e0b;
+      --accent-2:#12a4b4;
+      --bg:#0b2430;
+      --card:#0f2b36;
+      --text:#e6f1f5;
+      --muted:#9fb6bf;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#021a23);color:var(--text);line-height:1.45}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;position:sticky;top:0;backdrop-filter:blur(6px)}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:60px;height:60px;object-fit:contain;border-radius:8px;background:#04262d;padding:6px}
+    nav a{color:var(--text);text-decoration:none;padding:8px 10px;border-radius:6px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+    .book-btn{background:var(--accent);color:#081018;padding:8px 12px;border-radius:8px}
+    main{max-width:1000px;margin:24px auto;padding:0 16px}
+    section{margin-bottom:24px}
+    h2,h3{color:var(--accent)}
+    .cta{display:inline-block;background:var(--accent);color:#081018;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+    .cards{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:var(--card);padding:14px;border-radius:10px;flex:1;min-width:220px}
+    .card h4{margin-top:0;color:var(--accent-2)}
+    .card ul{margin:8px 0 0 18px;color:var(--muted)}
+    iframe{width:100%;border:0;border-radius:8px}
+    footer{margin-top:28px;padding:18px 16px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted);text-align:center}
+    @media(max-width:720px){.cards{flex-direction:column}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <img src="https://i.ibb.co/SJwpqLt/sh1nelab-logo.png" alt="SH1NELAB logo" class="logo">
+    <h1>SH1NELAB Detailing</h1>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+    <a href="#book" class="book-btn">Book Now</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <h2>Professional Car Detailing — Not your average car wash</h2>
+    <p>We clean, restore, and protect your vehicle — interior and exterior. Serving within 15 miles of Lawrenceville, GA.</p>
+    <a href="#book" class="cta">Book Now</a>
+  </section>
+
+  <section id="about">
+    <h2>About SH1NELAB</h2>
+    <p>We are a professional car detailing company focused on restoring and protecting vehicles. We use proven techniques and high quality products to bring out the best in your car.</p>
+    <h3>Why SH1NELAB stands out</h3>
+    <p>We are not just an average car wash. Most people think a car wash is a quick rinse and gone — our services prove otherwise. We take time to deep-clean, decontaminate, and protect your car with care and skill. Our interior and exterior packages include specialized steps you won't get at a normal wash.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>Interior Detail</h4>
+        <ul>
+          <li>Thorough Vacuuming on Seats & Flooring</li>
+          <li>Full Steam Cleaning</li>
+          <li>Tornador Blast for Hard-to-reach Areas</li>
+          <li>Decontamination of all Plastics & Leather</li>
+          <li>All Mats Cleaned & Restored</li>
+          <li>Streakless Windows & Mirrors</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Exterior Detail</h4>
+        <ul>
+          <li>Full Rims, Tires, Exhaust, & Gas Cap Cleaning</li>
+          <li>Pre-Wash Removing Bugs & Contamination</li>
+          <li>Foam Bath & Contact Wash</li>
+          <li>Complete Dry-Off</li>
+          <li>Streakless Windows & Mirrors</li>
+          <li>One Month Ceramic Wax Protection</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>Book with Booksy</h2>
+    <iframe src="https://sh1nelabdetailing.booksy.com/f/" style="height:600px;" title="Book Now"></iframe>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> <a href="tel:4708865525">470-886-5525</a></p>
+    <p><strong>Email:</strong> <a href="mailto:sh1nelabdetailingz@gmail.com">sh1nelabdetailingz@gmail.com</a></p>
+    <p><strong>Service Area:</strong> 15 miles around Lawrenceville, GA</p>
+    <h3>Find Us</h3>
+    <iframe src="https://www.google.com/maps?q=Lawrenceville+GA&output=embed" style="height:300px;"></iframe>
+  </section>
+</main>
+
+<footer>
+  © SH1NELAB Detailing — Serving Lawrenceville, GA
+</footer>
+
+</body>
+</html>
